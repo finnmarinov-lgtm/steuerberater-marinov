@@ -2,6 +2,21 @@
  "quelle": "Haufe",
  "meldungen": [
   {
+   "titel": "BFH: Irrtum beim Antrag auf Optionsverschonung und Nullbescheide",
+   "link": "https://www.haufe.de/steuern/rechtsprechung/keine-beschwer-durch-einen-nullbescheid_166_704314.html",
+   "datum": "2026-11-30"
+  },
+  {
+   "titel": "BFH: Vermietung von Flächen zur Fahrzeugabstellung immer umsatzsteuerpflichtig?",
+   "link": "https://www.haufe.de/steuern/rechtsprechung/eugh-vorlage_166_704310.html",
+   "datum": "2026-11-30"
+  },
+  {
+   "titel": "BFH: Zwei oder ein freiberuflicher Betrieb?",
+   "link": "https://www.haufe.de/steuern/rechtsprechung/ermittlung-nicht-abziehbarer-schuldzinsen-bei-freiberuflern_166_704146.html",
+   "datum": "2026-11-30"
+  },
+  {
    "titel": "Gesetzgebung: Rückblick über die Steueränderungen für das Jahr 2026",
    "link": "https://www.haufe.de/steuern/gesetzgebung-politik/jahreswechsel-steueraenderungen-2026_168_666612.html",
    "datum": "2026-11-27"
@@ -17,11 +32,6 @@
    "datum": "2026-11-27"
   },
   {
-   "titel": "BFH Pressemitteilung: Vorliegen eines einheitlichen freiberuflichen Betriebs",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/ermittlung-nicht-abziehbarer-schuldzinsen-bei-freiberuflern_166_704146.html",
-   "datum": "2026-11-26"
-  },
-  {
    "titel": "BFH: Alle am 26.11.2026 veröffentlichten Entscheidungen",
    "link": "https://www.haufe.de/steuern/rechtsprechung/bfh-alle-am-26112026-veroeffentlichten-entscheidungen_166_704134.html",
    "datum": "2026-11-26"
@@ -29,16 +39,6 @@
   {
    "titel": "Stellenanzeigen neu gedacht: Warum Kanzleien das Profil der Steuerfachangestellten neu schreiben sollten",
    "link": "https://www.haufe.de/steuern/taxulting/wie-kanzleien-steuerfachangestellte-erfolgreich-recruitieren_598848_703894.html",
-   "datum": "2026-11-26"
-  },
-  {
-   "titel": "Berechnung der einjährigen Haltefrist: Haltefrist bei mehreren Krypto-Wallets",
-   "link": "https://www.haufe.de/steuern/steuerwissen-tipps/haltefrist-bei-mehreren-krypto-wallets_170_703378.html",
-   "datum": "2026-11-26"
-  },
-  {
-   "titel": "BFH: Neue anhängige Verfahren im November 2026",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/bfh-neue-anhaengige-verfahren-im-november-2026_166_704080.html",
    "datum": "2026-11-26"
   }
  ]
