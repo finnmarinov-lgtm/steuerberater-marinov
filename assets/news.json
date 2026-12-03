@@ -2,6 +2,26 @@
  "quelle": "Haufe",
  "meldungen": [
   {
+   "titel": "Welche Stichtage für Buchhaltung und IT zählen: ViDA-Fahrplan bis 2035",
+   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/vida-fahrplan-bis-2035_168_704418.html",
+   "datum": "2026-12-02"
+  },
+  {
+   "titel": "Serie \"Regeln oder KI\", Teil 1 von 3: Regeln oder KI am Beispiel der Buchhaltungsanalyse",
+   "link": "https://www.haufe.de/steuern/steuerwissen-tipps/regeln-oder-ki-am-beispiel-der-buchhaltungsanalyse_170_704448.html",
+   "datum": "2026-12-02"
+  },
+  {
+   "titel": "Serie: Schlussabrechnungen der Coronahilfen: Novemberhilfe: Falsches Kreuz im Antrag als arglistige Täuschung?",
+   "link": "https://www.haufe.de/steuern/steuerwissen-tipps/was-gilt-als-arglistige-taeuschung-bei-novemberhilfe_170_704536.html",
+   "datum": "2026-12-02"
+  },
+  {
+   "titel": "FG Düsseldorf: Sonderabschreibung nach § 7b EStG für getrennte Doppelhaushälfte",
+   "link": "https://www.haufe.de/steuern/rechtsprechung/sonderabschreibung-fuer-getrennte-doppelhaushaelfte_166_698206.html",
+   "datum": "2026-12-02"
+  },
+  {
    "titel": "Umsatzsteuer Konzernumlagen: Ausnahmen, Organschaft und Abrechnung",
    "link": "https://www.haufe.de/steuern/steuerwissen-tipps/ust-konzernumlagen-ausnahmen-organschaft-und-abrechnung_170_703516.html",
    "datum": "2026-12-01"
@@ -20,26 +40,6 @@
    "titel": "FG Münster: Steuerermäßigung für energetische Sanierung bei Miteigentum",
    "link": "https://www.haufe.de/steuern/rechtsprechung/steuerermaessigung-fuer-energetische-sanierung-bei-miteigentum_166_698236.html",
    "datum": "2026-12-01"
-  },
-  {
-   "titel": "BMF: Verzeichnis der befreiten Goldmünzen für 2027",
-   "link": "https://www.haufe.de/steuern/finanzverwaltung/verzeichnis-der-befreiten-goldmuenzen_164_611506.html",
-   "datum": "2026-12-01"
-  },
-  {
-   "titel": "BFH: Irrtum beim Antrag auf Optionsverschonung und Nullbescheide",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/keine-beschwer-durch-einen-nullbescheid_166_704314.html",
-   "datum": "2026-11-30"
-  },
-  {
-   "titel": "BFH: Vermietung von Flächen zur Fahrzeugabstellung immer umsatzsteuerpflichtig?",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/eugh-vorlage_166_704310.html",
-   "datum": "2026-11-30"
-  },
-  {
-   "titel": "BFH: Zwei oder ein freiberuflicher Betrieb?",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/ermittlung-nicht-abziehbarer-schuldzinsen-bei-freiberuflern_166_704146.html",
-   "datum": "2026-11-30"
   }
  ]
 }
