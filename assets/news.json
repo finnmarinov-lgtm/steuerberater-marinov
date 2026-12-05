@@ -2,6 +2,31 @@
  "quelle": "Haufe",
  "meldungen": [
   {
+   "titel": "BMF: Hilfsmittelerlass 2027 wurde überarbeitet",
+   "link": "https://www.haufe.de/steuern/finanzverwaltung/hilfsmittelerlass-wurde-veroeffentlicht_164_636108.html",
+   "datum": "2026-12-04"
+  },
+  {
+   "titel": "Gesetz zur Einführung einer Kassenpflicht: Bundesrat will Papierbelege als Option erhalten",
+   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/bundesrat-will-papierbelege-als-option-erhalten_168_704932.html",
+   "datum": "2026-12-04"
+  },
+  {
+   "titel": "Serie \"Regeln oder KI\", Teil 2 von 3: Regeln mit KI-Unterstützung bauen und belastbar halten",
+   "link": "https://www.haufe.de/steuern/steuerwissen-tipps/regeln-mit-ki-unterstuetzung-bauen-und-belastbar-halten_170_704528.html",
+   "datum": "2026-12-04"
+  },
+  {
+   "titel": "Rentenreform: Rentenreform im Entwurf: Auswirkungen auf die Entgeltabrechnung",
+   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/rentenreform-auswirkungen-auf-die-entgeltabrechnung_168_704856.html",
+   "datum": "2026-12-04"
+  },
+  {
+   "titel": "Bundesregierung: Eckpunkte für ein Berichtsentlastungsgesetz",
+   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/berichtsentlastungsgesetz_168_704850.html",
+   "datum": "2026-12-04"
+  },
+  {
    "titel": "Hessisches FG: Erstattung von Vorauszahlungen ohne Steuerbescheid",
    "link": "https://www.haufe.de/steuern/rechtsprechung/fg-erstattung-von-vorauszahlungen-ohne-steuerbescheid_166_704414.html",
    "datum": "2026-12-03"
@@ -15,31 +40,6 @@
    "titel": "FG Düsseldorf: Haftungsbescheid für rückständige Umsatzsteuervorauszahlungen",
    "link": "https://www.haufe.de/steuern/rechtsprechung/haftungsbescheid-rueckstaendige-umsatzsteuervorauszahlungen_166_704434.html",
    "datum": "2026-12-03"
-  },
-  {
-   "titel": "Veräußerungsgewinne ermitteln und darlegen: Warum ein Krypto-Steuerreport keine Steuerbescheinigung ist",
-   "link": "https://www.haufe.de/steuern/steuerwissen-tipps/warum-ein-krypto-steuerreport-keine-steuerbescheinigung-ist_170_704442.html",
-   "datum": "2026-12-03"
-  },
-  {
-   "titel": "Gründerstory: Nach der Kanzleiübernahme: \"Wir bleiben ein Team, auch wenn ich jetzt Chefin bin\"",
-   "link": "https://www.haufe.de/steuern/taxulting/diese-steuerberaterin-ist-mit-29-jahren-kanzleiinhaberin_598848_704560.html",
-   "datum": "2026-12-03"
-  },
-  {
-   "titel": "Welche Stichtage für Buchhaltung und IT zählen: ViDA-Fahrplan bis 2035",
-   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/vida-fahrplan-bis-2035_168_704418.html",
-   "datum": "2026-12-02"
-  },
-  {
-   "titel": "Serie \"Regeln oder KI\", Teil 1 von 3: Regeln oder KI am Beispiel der Buchhaltungsanalyse",
-   "link": "https://www.haufe.de/steuern/steuerwissen-tipps/regeln-oder-ki-am-beispiel-der-buchhaltungsanalyse_170_704448.html",
-   "datum": "2026-12-02"
-  },
-  {
-   "titel": "Serie: Schlussabrechnungen der Coronahilfen: Novemberhilfe: Falsches Kreuz im Antrag als arglistige Täuschung?",
-   "link": "https://www.haufe.de/steuern/steuerwissen-tipps/was-gilt-als-arglistige-taeuschung-bei-novemberhilfe_170_704536.html",
-   "datum": "2026-12-02"
   }
  ]
 }
