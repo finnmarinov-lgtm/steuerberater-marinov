@@ -2,6 +2,16 @@
  "quelle": "Haufe",
  "meldungen": [
   {
+   "titel": "Steuerberaterprüfung: Hilfsmittelerlass: Farben werden zum Streitpunkt",
+   "link": "https://www.haufe.de/steuern/taxulting/hilfmittelerlass-steuerberaterpruefung-2027-sorgt-fuer-frust_598848_705130.html",
+   "datum": "2026-12-08"
+  },
+  {
+   "titel": "BVerfG: Verlustverrechnungsbeschränkungen für Aktien verfassungswidrig",
+   "link": "https://www.haufe.de/steuern/rechtsprechung/verlustverrechnungsbeschraenkungen-fuer-aktien-verfassungswidrig_166_705134.html",
+   "datum": "2026-12-08"
+  },
+  {
    "titel": "BMF: Berechnung der Lohnsteuer ab Januar 2027",
    "link": "https://www.haufe.de/steuern/finanzverwaltung/bmf-berechnung-der-lohnsteuer-ab-januar-2027_164_705028.html",
    "datum": "2026-12-07"
@@ -30,16 +40,6 @@
    "titel": "DStV: BMF schafft mehr Rechtssicherheit für den Übergang zur E-Rechnung",
    "link": "https://www.haufe.de/steuern/finanzverwaltung/bmf-schafft-mehr-rechtssicherheit-fuer-den-uebergang-zur-e-rechnung_164_704960.html",
    "datum": "2026-12-07"
-  },
-  {
-   "titel": "Serie \"Regeln oder KI\", Teil 3 von 3: Wo KI wirklich hilft und wie sich das testen lässt",
-   "link": "https://www.haufe.de/steuern/steuerwissen-tipps/wo-ki-wirklich-hilft-und-wie-sich-das-testen-laesst_170_704586.html",
-   "datum": "2026-12-07"
-  },
-  {
-   "titel": "BMF: Hilfsmittelerlass 2027 wurde überarbeitet",
-   "link": "https://www.haufe.de/steuern/finanzverwaltung/hilfsmittelerlass-wurde-veroeffentlicht_164_636108.html",
-   "datum": "2026-12-04"
   }
  ]
 }
