@@ -2,6 +2,26 @@
  "quelle": "Haufe",
  "meldungen": [
   {
+   "titel": "Verabschiedung im Bundestag: Gesetz zur Einführung einer Registrierkassenpflicht",
+   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/gesetz-zur-einfuehrung-einer-kassenpflicht_168_691756.html",
+   "datum": "2026-12-11"
+  },
+  {
+   "titel": "FG Köln: Formelle und materielle Ordnungsmäßigkeit einer Kassenbuchführung",
+   "link": "https://www.haufe.de/steuern/rechtsprechung/fg-koeln-ordnungsmaessigkeit-einer-kassenbuchfuehrung_166_704406.html",
+   "datum": "2026-12-11"
+  },
+  {
+   "titel": "BMF: Umsatzsteuerbefreiung für Konzessionsverträge unter § 2b UStG",
+   "link": "https://www.haufe.de/steuern/finanzverwaltung/bmf-steuerbefreiung-fuer-konzessionsvertraege-der-kommunen_164_705342.html",
+   "datum": "2026-12-11"
+  },
+  {
+   "titel": "BMF (Aktualisierung): Vermietung von Betriebsvorrichtungen",
+   "link": "https://www.haufe.de/steuern/finanzverwaltung/umsatzsteuerbefreiung-fuer-vermietung-von-betriebsvorrichtungen_164_701330.html",
+   "datum": "2026-12-11"
+  },
+  {
    "titel": "BFH Pressemitteilung: Vorlage an den EuGH wegen Fragen zur Auslegung der Kapitalansammlungsrichtlinie",
    "link": "https://www.haufe.de/steuern/rechtsprechung/auslegung-der-kapitalansammlungsrichtlinie_166_705440.html",
    "datum": "2026-12-10"
@@ -19,26 +39,6 @@
   {
    "titel": "BFH: Alle am 10.12.2026 veröffentlichten Entscheidungen",
    "link": "https://www.haufe.de/steuern/rechtsprechung/bfh-alle-am-10122026-veroeffentlichten-entscheidungen_166_705362.html",
-   "datum": "2026-12-10"
-  },
-  {
-   "titel": "BFH Pressemitteilung:  Sitzverlegung einer Drittstaatengesellschaft ins Inland",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/zur-koerperschaft-und-gewerbesteuerpflicht-nach-sitzverlegung_166_705388.html",
-   "datum": "2026-12-10"
-  },
-  {
-   "titel": "BFH Pressemitteilung: Nicht rechtsfähiger Verein mit wirtschaftlichem Geschäftsbetrieb",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/verein-mit-geschaeftsbetrieb-ist-kein-koerperschaftsteuersubjekt_166_705386.html",
-   "datum": "2026-12-10"
-  },
-  {
-   "titel": "Entwicklungen in der Steuerberatungsbranche: Private Equity, Venture Capital und KI oder die Frage: Wird die Steuerkanzlei so austauschbar wie der Stromanbieter?",
-   "link": "https://www.haufe.de/steuern/taxulting/was-private-equity-venture-capital-und-ki-fuer-kanzleien-bedeuten_598848_705304.html",
-   "datum": "2026-12-10"
-  },
-  {
-   "titel": "FG München : vGA bei unklarer bzw. nicht umgesetzter Darlehensvereinbarung",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/vga-bei-unklarer-darlehensvereinbarung_166_704844.html",
    "datum": "2026-12-10"
   }
  ]
