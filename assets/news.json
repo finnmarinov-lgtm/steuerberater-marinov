@@ -2,6 +2,21 @@
  "quelle": "Haufe",
  "meldungen": [
   {
+   "titel": "BFH: Zum Fahrtenbuch eines Rechtsanwalts als Berufsgeheimnisträger",
+   "link": "https://www.haufe.de/steuern/rechtsprechung/geschwaerztes-fahrtenbuch-eines-rechtsanwalts_166_705528.html",
+   "datum": "2026-12-14"
+  },
+  {
+   "titel": "BFH: Kein Zufluss von Einnahmen bei Gutschrift von Lohnbestandteilen auf einem Zeitwertkonto",
+   "link": "https://www.haufe.de/steuern/rechtsprechung/zeitwertkonto-fuer-gesellschafter-geschaeftsfuehrer_166_705522.html",
+   "datum": "2026-12-14"
+  },
+  {
+   "titel": "BFH: Zwischenerwerb im Sinne des § 1 Abs. 1 Nr. 6 und 7 GrEStG",
+   "link": "https://www.haufe.de/steuern/rechtsprechung/grunderwerbsteuer-bei-abtretung-der-rechte-aus-einem-kaufangebot_166_705520.html",
+   "datum": "2026-12-14"
+  },
+  {
    "titel": "Verabschiedung im Bundestag: Gesetz zur Einführung einer Registrierkassenpflicht",
    "link": "https://www.haufe.de/steuern/gesetzgebung-politik/gesetz-zur-einfuehrung-einer-kassenpflicht_168_691756.html",
    "datum": "2026-12-11"
@@ -24,21 +39,6 @@
   {
    "titel": "BFH Pressemitteilung: Vorlage an den EuGH wegen Fragen zur Auslegung der Kapitalansammlungsrichtlinie",
    "link": "https://www.haufe.de/steuern/rechtsprechung/auslegung-der-kapitalansammlungsrichtlinie_166_705440.html",
-   "datum": "2026-12-10"
-  },
-  {
-   "titel": "BFH Pressemitteilung: Hessisches Grundsteuergesetz ist verfassungsgemäß",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/hessisches-grundsteuergesetz-verfassungsgemaess_166_705432.html",
-   "datum": "2026-12-10"
-  },
-  {
-   "titel": "BFH Pressemitteilung: Hamburgisches Grundsteuergesetz ist verfassungsgemäß",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/bfh-hamburgisches-grundsteuergesetz-ist-verfassungsgemaess_166_705430.html",
-   "datum": "2026-12-10"
-  },
-  {
-   "titel": "BFH: Alle am 10.12.2026 veröffentlichten Entscheidungen",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/bfh-alle-am-10122026-veroeffentlichten-entscheidungen_166_705362.html",
    "datum": "2026-12-10"
   }
  ]
