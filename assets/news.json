@@ -2,6 +2,26 @@
  "quelle": "Haufe",
  "meldungen": [
   {
+   "titel": "BMF: Überarbeitetes Anwendungsschreiben zum InvStG",
+   "link": "https://www.haufe.de/steuern/finanzverwaltung/bmf-ueberarbeitetes-anwendungsschreiben-zum-invstg_164_705622.html",
+   "datum": "2026-12-15"
+  },
+  {
+   "titel": "BMF: Unentgeltliche oder verbilligte Mahlzeiten an Arbeitnehmer ab 2027",
+   "link": "https://www.haufe.de/steuern/finanzverwaltung/unentgeltliche-oder-verbilligte-mahlzeiten-an-arbeitnehmer_164_611624.html",
+   "datum": "2026-12-15"
+  },
+  {
+   "titel": "BMF: Aufteilung eines einheitlichen Sozialversicherungsbeitrags für VZ 2027",
+   "link": "https://www.haufe.de/steuern/finanzverwaltung/aufteilung-eines-einheitlichen-sozialversicherungsbeitrags_164_556030.html",
+   "datum": "2026-12-15"
+  },
+  {
+   "titel": "FinMin: Finanzämter wahren Weihnachtsfrieden",
+   "link": "https://www.haufe.de/steuern/finanzverwaltung/finmin-finanzaemter-wahren-weihnachtsfrieden_164_389074.html",
+   "datum": "2026-12-15"
+  },
+  {
    "titel": "BFH: Zum Fahrtenbuch eines Rechtsanwalts als Berufsgeheimnisträger",
    "link": "https://www.haufe.de/steuern/rechtsprechung/geschwaerztes-fahrtenbuch-eines-rechtsanwalts_166_705528.html",
    "datum": "2026-12-14"
@@ -20,26 +40,6 @@
    "titel": "Verabschiedung im Bundestag: Gesetz zur Einführung einer Registrierkassenpflicht",
    "link": "https://www.haufe.de/steuern/gesetzgebung-politik/gesetz-zur-einfuehrung-einer-kassenpflicht_168_691756.html",
    "datum": "2026-12-11"
-  },
-  {
-   "titel": "FG Köln: Formelle und materielle Ordnungsmäßigkeit einer Kassenbuchführung",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/fg-koeln-ordnungsmaessigkeit-einer-kassenbuchfuehrung_166_704406.html",
-   "datum": "2026-12-11"
-  },
-  {
-   "titel": "BMF: Umsatzsteuerbefreiung für Konzessionsverträge unter § 2b UStG",
-   "link": "https://www.haufe.de/steuern/finanzverwaltung/bmf-steuerbefreiung-fuer-konzessionsvertraege-der-kommunen_164_705342.html",
-   "datum": "2026-12-11"
-  },
-  {
-   "titel": "BMF (Aktualisierung): Vermietung von Betriebsvorrichtungen",
-   "link": "https://www.haufe.de/steuern/finanzverwaltung/umsatzsteuerbefreiung-fuer-vermietung-von-betriebsvorrichtungen_164_701330.html",
-   "datum": "2026-12-11"
-  },
-  {
-   "titel": "BFH Pressemitteilung: Vorlage an den EuGH wegen Fragen zur Auslegung der Kapitalansammlungsrichtlinie",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/auslegung-der-kapitalansammlungsrichtlinie_166_705440.html",
-   "datum": "2026-12-10"
   }
  ]
 }
