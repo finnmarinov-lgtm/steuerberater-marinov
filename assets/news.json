@@ -2,6 +2,26 @@
  "quelle": "Haufe",
  "meldungen": [
   {
+   "titel": "Bundesrat stimmt zu: Gesetz zur Einführung einer Registrierkassenpflicht",
+   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/gesetz-zur-einfuehrung-einer-kassenpflicht_168_691756.html",
+   "datum": "2026-12-18"
+  },
+  {
+   "titel": "Niedersächsisches FG: Steuerbegünstigung für energetische Sanierung in Eigenleistung?",
+   "link": "https://www.haufe.de/steuern/rechtsprechung/35c-estg-auch-fuer-eigenleistung_166_705990.html",
+   "datum": "2026-12-18"
+  },
+  {
+   "titel": "FG Münster: Organschaft scheitert an rein variabler Ausgleichszahlung",
+   "link": "https://www.haufe.de/steuern/rechtsprechung/organschaft-scheitert-an-rein-variabler-ausgleichszahlung_166_705974.html",
+   "datum": "2026-12-18"
+  },
+  {
+   "titel": "FG Münster: Betriebseinnahmen durch \"Mietzuschuss\" des Jugendamts bei Großtagespflege",
+   "link": "https://www.haufe.de/steuern/rechtsprechung/zufluss-von-mietzuschuss-des-jugendamts_166_705952.html",
+   "datum": "2026-12-18"
+  },
+  {
    "titel": "BFH Pressemitteilung: Aufwendungen für Nahrungsergänzungsmittel keine außergewöhnlichen Belastungen",
    "link": "https://www.haufe.de/steuern/rechtsprechung/kosten-fuer-nahrungsergaenzungsmittel-nicht-absetzbar_166_705970.html",
    "datum": "2026-12-17"
@@ -19,26 +39,6 @@
   {
    "titel": "BMF: Ausgleichszahlungen bei vorzeitiger Kündigung von Telekommunikationsverträgen",
    "link": "https://www.haufe.de/steuern/finanzverwaltung/ust-bei-vorzeitiger-kuendigung-von-telekommunikationsvertraegen_164_705836.html",
-   "datum": "2026-12-17"
-  },
-  {
-   "titel": "BMF: Steuerliche Förderung der betrieblichen Altersversorgung",
-   "link": "https://www.haufe.de/steuern/finanzverwaltung/bmf-steuerliche-foerderung-der-betrieblichen-altersversorgung_164_705818.html",
-   "datum": "2026-12-17"
-  },
-  {
-   "titel": "BMF: Neues AStG-Anwendungsschreiben",
-   "link": "https://www.haufe.de/steuern/finanzverwaltung/bmf-neues-astg-anwendungsschreiben_164_705740.html",
-   "datum": "2026-12-17"
-  },
-  {
-   "titel": "Steueränderungen: Bundesrat entscheidet über einige steuerrechtliche Änderungen",
-   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/bundesrat-steueraenderungen_168_669698.html",
-   "datum": "2026-12-17"
-  },
-  {
-   "titel": "BVerfG: Verlustverrechnungsbeschränkung für Aktienveräußerungsverluste verfassungswidrig",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/verlustverrechnungsbeschraenkungen-fuer-aktien-verfassungswidrig_166_705134.html",
    "datum": "2026-12-17"
   }
  ]
