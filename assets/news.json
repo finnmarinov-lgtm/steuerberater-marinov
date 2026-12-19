@@ -2,6 +2,36 @@
  "quelle": "Haufe",
  "meldungen": [
   {
+   "titel": "Steueränderungen: Bundesrat stimmt einigen steuerrechtlichen Änderungen zu",
+   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/bundesrat-steueraenderungen_168_669698.html",
+   "datum": "2026-12-18"
+  },
+  {
+   "titel": "Die gesetzlichen Änderungen im Umsatzsteuerrecht",
+   "link": "https://www.haufe.de/steuern/steuerwissen-tipps/umsatzsteuer-2027/die-gesetzlichen-aenderungen-im-umsatzsteuerrecht-2026-2027_170_702784.html",
+   "datum": "2026-12-18"
+  },
+  {
+   "titel": "Bundesrat stimmt zu: Jahressteuergesetz 2026",
+   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/bmf-referentenentwurf-fuer-ein-jahressteuergesetzes-2026_168_687492.html",
+   "datum": "2026-12-18"
+  },
+  {
+   "titel": "Bundesrat stimmt zu: Stärkung der Zollverwaltung und die Bekämpfung der Finanzkriminalität",
+   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/zollfinanzgerechtigkeitsgesetz_168_679030.html",
+   "datum": "2026-12-18"
+  },
+  {
+   "titel": "Bundesrat stimmt zu: Haushaltsbegleitgesetz 2027",
+   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/haushaltsbegleitgesetz-2027_168_705716.html",
+   "datum": "2026-12-18"
+  },
+  {
+   "titel": "Bundesrat stimmt zu: Vierte Verordnung zur Änderung der Steueroasen-Abwehrverordnung",
+   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/vierte-verordnung-zur-aenderung-der-steueroasen-abwehrverordnung_168_701248.html",
+   "datum": "2026-12-18"
+  },
+  {
    "titel": "Bundesrat stimmt zu: Gesetz zur Einführung einer Registrierkassenpflicht",
    "link": "https://www.haufe.de/steuern/gesetzgebung-politik/gesetz-zur-einfuehrung-einer-kassenpflicht_168_691756.html",
    "datum": "2026-12-18"
@@ -10,36 +40,6 @@
    "titel": "Niedersächsisches FG: Steuerbegünstigung für energetische Sanierung in Eigenleistung?",
    "link": "https://www.haufe.de/steuern/rechtsprechung/35c-estg-auch-fuer-eigenleistung_166_705990.html",
    "datum": "2026-12-18"
-  },
-  {
-   "titel": "FG Münster: Organschaft scheitert an rein variabler Ausgleichszahlung",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/organschaft-scheitert-an-rein-variabler-ausgleichszahlung_166_705974.html",
-   "datum": "2026-12-18"
-  },
-  {
-   "titel": "FG Münster: Betriebseinnahmen durch \"Mietzuschuss\" des Jugendamts bei Großtagespflege",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/zufluss-von-mietzuschuss-des-jugendamts_166_705952.html",
-   "datum": "2026-12-18"
-  },
-  {
-   "titel": "BFH Pressemitteilung: Aufwendungen für Nahrungsergänzungsmittel keine außergewöhnlichen Belastungen",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/kosten-fuer-nahrungsergaenzungsmittel-nicht-absetzbar_166_705970.html",
-   "datum": "2026-12-17"
-  },
-  {
-   "titel": "BFH: Alle am 17.12.2026 veröffentlichten Entscheidungen",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/bfh-alle-am-17122026-veroeffentlichten-entscheidungen_166_705966.html",
-   "datum": "2026-12-17"
-  },
-  {
-   "titel": "Cybersicherheit : Wenn KI selbst zum Sicherheitsfaktor wird – das Risiko autonomer Agenten für Steuerkanzleien",
-   "link": "https://www.haufe.de/steuern/taxulting/das-risiko-autonomer-agenten-fuer-steuerkanzleien_598848_705768.html",
-   "datum": "2026-12-17"
-  },
-  {
-   "titel": "BMF: Ausgleichszahlungen bei vorzeitiger Kündigung von Telekommunikationsverträgen",
-   "link": "https://www.haufe.de/steuern/finanzverwaltung/ust-bei-vorzeitiger-kuendigung-von-telekommunikationsvertraegen_164_705836.html",
-   "datum": "2026-12-17"
   }
  ]
 }
