@@ -2,6 +2,31 @@
  "quelle": "Haufe",
  "meldungen": [
   {
+   "titel": "BMF: Muster der Umsatzsteuererklärung 2027",
+   "link": "https://www.haufe.de/steuern/finanzverwaltung/bmf-muster-der-umsatzsteuererklaerung-2027_164_706362.html",
+   "datum": "2026-12-23"
+  },
+  {
+   "titel": "BMF: Umsatzsteuer-Voranmeldungs- und -Vorauszahlungsverfahren 2027",
+   "link": "https://www.haufe.de/steuern/finanzverwaltung/umsatzsteuer-voranmeldungs-und-vorauszahlungsverfahren-2026_164_670394.html",
+   "datum": "2026-12-23"
+  },
+  {
+   "titel": "Wo das BMF nachbessert und wo Fragen offenbleiben: Neuer Anwendungserlass zum Außensteuergesetz",
+   "link": "https://www.haufe.de/steuern/finanzverwaltung/bmf-neues-astg-anwendungsschreiben_164_705740.html",
+   "datum": "2026-12-23"
+  },
+  {
+   "titel": "Kanzleistrategie: Womit Steuerkanzleien rechnen können",
+   "link": "https://www.haufe.de/steuern/taxulting/kanzleistrategie-womit-steuerkanzleien-rechnen-koennen_598848_706098.html",
+   "datum": "2026-12-23"
+  },
+  {
+   "titel": "Bundesamt für Justiz: Fristablauf zur Offenlegung der Jahresabschlüsse für das Geschäftsjahr 2025",
+   "link": "https://www.haufe.de/steuern/finanzverwaltung/offenlegung-der-jahresabschluesse-fuer-das-geschaeftsjahr-2025_164_706256.html",
+   "datum": "2026-12-23"
+  },
+  {
    "titel": "Anzahlungen und Schlussrechnungen - Teil 2: Schlussrechnung und E-Rechnung korrekt erstellen",
    "link": "https://www.haufe.de/steuern/steuerwissen-tipps/schlussrechnung-und-e-rechnung-korrekt-erstellen_170_705676.html",
    "datum": "2026-12-22"
@@ -15,31 +40,6 @@
    "titel": "Sächsisches FG: Bereitstellung von Gesundheits-Apps ist umsatzsteuerpflichtig",
    "link": "https://www.haufe.de/steuern/rechtsprechung/bereitstellung-von-gesundheits-apps-ist-umsatzsteuerpflichtig_166_701174.html",
    "datum": "2026-12-22"
-  },
-  {
-   "titel": "BFH: Zur Besteuerung der dem Provider bei Prepaid-Verträgen endgültig verbliebenen Restguthaben",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/umsatzsteuer-bei-restguthaben-aus-prepaid-vertraegen_166_706108.html",
-   "datum": "2026-12-21"
-  },
-  {
-   "titel": "BFH: Anteil an einer Kapitalgesellschaft im Sinne von § 7 Abs. 8 Satz 1 ErbStG",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/disquotale-einlage-in-eine-kgaa-als-freigebige-zuwendung_166_706104.html",
-   "datum": "2026-12-21"
-  },
-  {
-   "titel": "BFH: Aufwendungen für Nahrungsergänzungsmittel keine außergewöhnlichen Belastungen",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/kosten-fuer-nahrungsergaenzungsmittel-nicht-absetzbar_166_705970.html",
-   "datum": "2026-12-21"
-  },
-  {
-   "titel": "Hessisches FG: Besteuerung des \"Stacks\" beim Online-Poker",
-   "link": "https://www.haufe.de/steuern/rechtsprechung/hessisches-fg-besteuerung-des-stacks-beim-online-poker_166_705994.html",
-   "datum": "2026-12-21"
-  },
-  {
-   "titel": "Steueränderungen: Bundesrat stimmt einigen steuerrechtlichen Änderungen zu",
-   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/bundesrat-steueraenderungen_168_669698.html",
-   "datum": "2026-12-18"
   }
  ]
 }
