@@ -2,6 +2,16 @@
  "quelle": "Haufe",
  "meldungen": [
   {
+   "titel": "Jahreswechsel: Steueränderungen 2027",
+   "link": "https://www.haufe.de/steuern/gesetzgebung-politik/steueraenderungen-2027_168_705470.html",
+   "datum": "2026-12-30"
+  },
+  {
+   "titel": "BFH: Neue anhängige Verfahren im Dezember 2026",
+   "link": "https://www.haufe.de/steuern/rechtsprechung/bfh-neue-anhaengige-verfahren-im-dezember-2026_166_706524.html",
+   "datum": "2026-12-30"
+  },
+  {
    "titel": "BMF: Neue Verwaltungsregeln zu den Reisekosten",
    "link": "https://www.haufe.de/steuern/finanzverwaltung/reisekosten-von-arbeitnehmern-bmf-schreiben_164_531782.html",
    "datum": "2026-12-29"
@@ -29,16 +39,6 @@
   {
    "titel": "BMF: Umsatzsteuer-Voranmeldungs- und -Vorauszahlungsverfahren 2027",
    "link": "https://www.haufe.de/steuern/finanzverwaltung/umsatzsteuer-voranmeldungs-und-vorauszahlungsverfahren-2026_164_670394.html",
-   "datum": "2026-12-23"
-  },
-  {
-   "titel": "Wo das BMF nachbessert und wo Fragen offenbleiben: Neuer Anwendungserlass zum Außensteuergesetz",
-   "link": "https://www.haufe.de/steuern/finanzverwaltung/bmf-neues-astg-anwendungsschreiben_164_705740.html",
-   "datum": "2026-12-23"
-  },
-  {
-   "titel": "Kanzleistrategie: Womit Steuerkanzleien rechnen können",
-   "link": "https://www.haufe.de/steuern/taxulting/kanzleistrategie-womit-steuerkanzleien-rechnen-koennen_598848_706098.html",
    "datum": "2026-12-23"
   }
  ]
